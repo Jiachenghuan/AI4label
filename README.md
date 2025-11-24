@@ -44,7 +44,10 @@ GEMINI_API_KEY=your_actual_api_key_here
     *   `example_clip.mp4`: 一个短视频片段（例如 1 分钟），包含您想要提取的典型事件。
     *   `sample_analysis.json`: 对应上述短视频的手工标注结果（作为模型的“教科书”）。
 *   **输入数据** (`data/inputs/`)：
-    *   `target_long_video.mp4`: 您想要分析的长视频文件。
+    **强烈建议**按照 **"运动项目/赛事名称"** 的目录结构存放视频，以便生成清晰的输出文件结构。
+    *   推荐结构：`data/inputs/<运动项目>/<赛事名称>/<视频文件>`
+    *   例如：`data/inputs/Football/WorldCup/match_01.mp4`
+    *   程序会自动递归扫描该目录下的所有视频。
 
 ### 4. 运行分析
 
