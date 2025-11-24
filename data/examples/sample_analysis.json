@@ -1,0 +1,18 @@
+[
+    {
+        "start_timestamp": "00:15",
+        "end_timestamp": "00:20",
+        "event_type": "Three-point shot",
+        "description": "Player #30 receives a pass and shoots from the three-point line.",
+        "outcome": "Made",
+        "_reasoning": "Clear view of the player behind the arc and the ball going through the hoop."
+    },
+    {
+        "start_timestamp": "00:45",
+        "end_timestamp": "00:50",
+        "event_type": "Steal",
+        "description": "Player #23 intercepts a pass intended for the opponent.",
+        "outcome": "Success",
+        "_reasoning": "Defensive player deflects the ball and gains possession."
+    }
+]
